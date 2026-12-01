@@ -1,0 +1,20 @@
+{
+  "name": "httpx",
+  "package": "httpx",
+  "version": "1.0.0",
+  "title": "مكتبة httpx — عميل HTTP للغة APL",
+  "description": "عميل HTTP. كلمات عربية للغة APL تلف حزمة httpx.",
+  "entry": "httpx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "httpx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "httpx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-httpx"
+}
